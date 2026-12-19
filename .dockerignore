@@ -1,0 +1,9 @@
+**
+!requirements.txt
+!src/
+!src/netguard/
+!src/netguard/__init__.py
+!src/netguard/features/
+!src/netguard/features/__init__.py
+!src/netguard/serving/
+!src/netguard/serving/__init__.py

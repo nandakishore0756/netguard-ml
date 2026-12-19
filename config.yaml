@@ -1,0 +1,7 @@
+data: data/raw/cicids2017
+unsw: data/raw/unsw-nb15
+seed: 42
+trees: 64
+depth: 14
+jobs: 8
+recall: 0.95
